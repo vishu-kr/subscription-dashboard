@@ -1,4 +1,4 @@
-# SubSpace — Subscription Management Dashboard
+# Subscription Management Dashboard
 
 A fully-featured subscription management dashboard built with React + Vite, Redux Toolkit, and CSS Modules.
 
